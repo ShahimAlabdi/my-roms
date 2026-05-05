@@ -1,0 +1,10 @@
+{
+  "title": "My Games",
+  "items": [
+    {
+      "title": "My NES Game",
+      "type": "nes",
+      "rom": "RAW_GITHUB_URL_HERE"
+    }
+  ]
+}
